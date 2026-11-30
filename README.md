@@ -101,7 +101,15 @@
 </a>
 
 ---
+<h2 align="center">🔥 GitHub Streak</h2>
 
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AishuChintuJ&theme=tokyonight&hide_border=true" />
+</div>
+
+<h2 align="center">💻 My GitHub Activity</h2>
+
+<img src="https://ghchart.rshah.org/AishuChintuJ" alt="GitHub Contributions Chart" width="100%" />
 <div align="center">
 
 ### 💫 Learning, Building & Growing Every Day!
