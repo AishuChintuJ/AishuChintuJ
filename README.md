@@ -18,7 +18,7 @@
 - 🌱 Currently learning **Full Stack Development & Generative AI**
 - 💻 Practicing Data Structures and Algorithms
 - 🚀 Love building projects and exploring new technologies
-- 🎯 Goal: Become a skilled Software Engineer
+- 🎯 Goal: Become a Software Engineer
 
 ---
 
@@ -67,7 +67,7 @@
 
 ## 🚀 Featured Projects
 
-### ♻️ IntellBin – Intelligent Waste Segregation System
+### ♻️ IntellBin – An Intelligent waste Segregation and Monitoring System using IoT and Deep Learning
 - AI-powered waste detection and segregation
 - YOLOv8 and IoT-based monitoring
 - Automated waste classification
@@ -96,9 +96,6 @@
 
 ## 🐍 Contribution Graph
 
-<a href="https://github.com/AishuChintuJ">
-  <img src="https://img.shields.io/badge/GitHub-Contributions-purple?style=for-the-badge&logo=github" />
-</a>
 
 ---
 <h2 align="center">🔥 GitHub Streak</h2>
